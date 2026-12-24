@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: d2d3727f9588b9943baf8bd4cbb834ee
+labels:
+- Cartoon
+- Projectile
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8951122793017111155
+    second: obsidian-drake-fx_0
+  - first:
+      213: -4835028125976795549
+    second: obsidian-drake-fx_1
+  - first:
+      213: 3275511754025525384
+    second: obsidian-drake-fx_2
+  - first:
+      213: 8533807548265502216
+    second: obsidian-drake-fx_3
+  - first:
+      213: 679448037155848603
+    second: obsidian-drake-fx_4
+  - first:
+      213: -2127134295252267680
+    second: obsidian-drake-fx_5
+  - first:
+      213: -1419384363703510447
+    second: obsidian-drake-fx_6
+  - first:
+      213: -5744008953000498582
+    second: obsidian-drake-fx_7
+  - first:
+      213: -149227638997533069
+    second: obsidian-drake-fx_8
+  - first:
+      213: -4489915725375736490
+    second: obsidian-drake-fx_9
+  - first:
+      213: 4653936000450217546
+    second: obsidian-drake-fx_10
+  - first:
+      213: 5975495115861106366
+    second: obsidian-drake-fx_11
+  - first:
+      213: -6303373985537857213
+    second: obsidian-drake-fx_12
+  - first:
+      213: -922381678765787366
+    second: obsidian-drake-fx_13
+  - first:
+      213: -2088475525804994724
+    second: obsidian-drake-fx_14
+  - first:
+      213: 2377569197913800657
+    second: obsidian-drake-fx_15
+  - first:
+      213: -8103808100683886586
+    second: obsidian-drake-fx_16
+  - first:
+      213: -8747096192376858248
+    second: obsidian-drake-fx_17
+  - first:
+      213: 6971012045031516952
+    second: obsidian-drake-fx_18
+  - first:
+      213: -4926672019246819843
+    second: obsidian-drake-fx_19
+  - first:
+      213: 1969388446515895182
+    second: obsidian-drake-fx_20
+  - first:
+      213: -42797103012995668
+    second: obsidian-drake-fx_21
+  - first:
+      213: -4930626104571963042
+    second: obsidian-drake-fx_22
+  - first:
+      213: -1363340952818598393
+    second: obsidian-drake-fx_23
+  - first:
+      213: 8707750935993317249
+    second: obsidian-drake-fx_24
+  - first:
+      213: 3372880827759224021
+    second: obsidian-drake-fx_25
+  - first:
+      213: 4678883765695797867
+    second: obsidian-drake-fx_26
+  - first:
+      213: -1316282964596213790
+    second: obsidian-drake-fx_27
+  - first:
+      213: -5056535641973044317
+    second: obsidian-drake-fx_28
+  - first:
+      213: 8515508762814863402
+    second: obsidian-drake-fx_29
+  - first:
+      213: -6455126398200158295
+    second: obsidian-drake-fx_30
+  - first:
+      213: -6013167633023340982
+    second: obsidian-drake-fx_31
+  - first:
+      213: -804324535747372338
+    second: obsidian-drake-fx_32
+  - first:
+      213: -8254504877985287593
+    second: obsidian-drake-fx_33
+  - first:
+      213: 4823418568481972763
+    second: obsidian-drake-fx_34
+  - first:
+      213: -4339820818326291604
+    second: obsidian-drake-fx_35
+  - first:
+      213: -6386361010386062770
+    second: obsidian-drake-fx_36
+  - first:
+      213: -5640317789708848788
+    second: obsidian-drake-fx_37
+  - first:
+      213: 3175793880141129426
+    second: obsidian-drake-fx_38
+  - first:
+      213: -3068357168675529967
+    second: obsidian-drake-fx_39
+  - first:
+      213: 4665333867998302464
+    second: obsidian-drake-fx_40
+  - first:
+      213: -1770454923166795056
+    second: obsidian-drake-fx_41
+  - first:
+      213: -4681732847811999981
+    second: obsidian-drake-fx_42
+  - first:
+      213: -8429980365458161949
+    second: obsidian-drake-fx_43
+  - first:
+      213: -3164325937159801650
+    second: obsidian-drake-fx_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: obsidian-drake-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9a3a83a2575ccbf0deee02b0f12521f
+      internalID: -711307552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obsidian-drake-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 823706f7038fc48403d827f6aa73155a
+      internalID: -628021662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obsidian-drake-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 128c7588858b4ade7bd3780cc1d45cee
+      internalID: -848163566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obsidian-drake-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a38c17fd52bb65f0d8711c715cdf80c7
+      internalID: 1611698539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obsidian-drake-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee1d89ee710dd5d80c364a3c944ee65e
+      internalID: -589222112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obsidian-drake-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0f8ea1b9ec47f6d252b67ddc71cf1aa
+      internalID: 46915148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obsidian-drake-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9204cb80a65a9a6d9f0d23522888c847
+      internalID: 438548352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obsidian-drake-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b56b0b54d5af727d4f4f2223e6ddf67
+      internalID: -1644684564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obsidian-drake-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e240f626493f02ce6324fa5ca98a26e
+      internalID: 494779948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obsidian-drake-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87d46ea0f691d81f721b64a1c0174f09
+      internalID: 1255774384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a289287e29e4b314a8cc165ce1e346c1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      obsidian-drake-fx-01: -711307552
+      obsidian-drake-fx-02: -628021662
+      obsidian-drake-fx-03: -848163566
+      obsidian-drake-fx-04: 1611698539
+      obsidian-drake-fx-05: -589222112
+      obsidian-drake-fx-06: 46915148
+      obsidian-drake-fx-07: 438548352
+      obsidian-drake-fx-08: -1644684564
+      obsidian-drake-fx-09: 494779948
+      obsidian-drake-fx-10: 1255774384
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/obsidian-drake-fx.png
+  uploadId: 1070856

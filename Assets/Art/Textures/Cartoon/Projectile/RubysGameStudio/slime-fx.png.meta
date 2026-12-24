@@ -1,0 +1,501 @@
+fileFormatVersion: 2
+guid: 4a8b089536d06e74ba875c3f1958a61a
+labels:
+- Cartoon
+- Projectile
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9118951772960280367
+    second: slime-fx_0
+  - first:
+      213: 7176622070316635124
+    second: slime-fx_1
+  - first:
+      213: -7083075860730619284
+    second: slime-fx_2
+  - first:
+      213: -2015545421043739263
+    second: slime-fx_3
+  - first:
+      213: -3604623159402458316
+    second: slime-fx_4
+  - first:
+      213: 9113924146929209544
+    second: slime-fx_5
+  - first:
+      213: -328600260189182325
+    second: slime-fx_6
+  - first:
+      213: -4662040948327571403
+    second: slime-fx_7
+  - first:
+      213: 2521217755217925500
+    second: slime-fx_8
+  - first:
+      213: -7547678002416531624
+    second: slime-fx_9
+  - first:
+      213: 790249482711758880
+    second: slime-fx_10
+  - first:
+      213: 1067866400905852281
+    second: slime-fx_11
+  - first:
+      213: 7152021351142229520
+    second: slime-fx_12
+  - first:
+      213: -191545037706190288
+    second: slime-fx_13
+  - first:
+      213: 7626262108207028664
+    second: slime-fx_14
+  - first:
+      213: -8466374825443476193
+    second: slime-fx_15
+  - first:
+      213: -6676150322457779896
+    second: slime-fx_16
+  - first:
+      213: 8625226414257554393
+    second: slime-fx_17
+  - first:
+      213: 7617543000326873951
+    second: slime-fx_18
+  - first:
+      213: 6624489575075593875
+    second: slime-fx_19
+  - first:
+      213: -8224268540287983033
+    second: slime-fx_20
+  - first:
+      213: -5395280518036087724
+    second: slime-fx_21
+  - first:
+      213: 8988472587670981393
+    second: slime-fx_22
+  - first:
+      213: -5297434571444111374
+    second: slime-fx_23
+  - first:
+      213: 531713992252883222
+    second: slime-fx_24
+  - first:
+      213: 3466911658232660580
+    second: slime-fx_25
+  - first:
+      213: -4119172265693773384
+    second: slime-fx_26
+  - first:
+      213: -1744539767221455736
+    second: slime-fx_27
+  - first:
+      213: 3108644519178112294
+    second: slime-fx_28
+  - first:
+      213: 1860805193722087540
+    second: slime-fx_29
+  - first:
+      213: -5895761378190458095
+    second: slime-fx_30
+  - first:
+      213: 3086158246027519175
+    second: slime-fx_31
+  - first:
+      213: -3585746712045070644
+    second: slime-fx_32
+  - first:
+      213: -6734270159098914157
+    second: slime-fx_33
+  - first:
+      213: 2404363613326666522
+    second: slime-fx_34
+  - first:
+      213: 3489806485615786069
+    second: slime-fx_35
+  - first:
+      213: -6301187159709523204
+    second: slime-fx_36
+  - first:
+      213: -9147308090953604976
+    second: slime-fx_37
+  - first:
+      213: -6281082296183984477
+    second: slime-fx_38
+  - first:
+      213: -8373355087947262035
+    second: slime-fx_39
+  - first:
+      213: 6638962916248001610
+    second: slime-fx_40
+  - first:
+      213: -8726366767134217189
+    second: slime-fx_41
+  - first:
+      213: 1088246287166480278
+    second: slime-fx_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: slime-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b255a3cc5f861f4a49d2df8d606545c
+      internalID: -613698489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d03dfc50da703e10ba3f4343dbae22b4
+      internalID: 1742906798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eaebf99a23018e3f7ae86223741a76c
+      internalID: -1664397367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1b7df74d7632c6b8ca78834a62a47ea
+      internalID: -1654500320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e838e28fb913328786636c5a9ac0f69
+      internalID: -568714796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cf7fc7cc86ab0b587ad2d720d464f58
+      internalID: -1669538768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cde23e77445cdfa432dc7a24a44c6f80
+      internalID: 1285067685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c64762d4985a50e371d0381b06431a9c
+      internalID: -155736882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdd1c4d801584619cfeb19984c083aab
+      internalID: 1192094619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acf97e4bfcb3f23ca7cc326944890540
+      internalID: -921746317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6c93c3c28a88b3e4f99670d7a3f15be3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      slime-fx-01: -613698489
+      slime-fx-02: 1742906798
+      slime-fx-03: -1664397367
+      slime-fx-04: -1654500320
+      slime-fx-05: -568714796
+      slime-fx-06: -1669538768
+      slime-fx-07: 1285067685
+      slime-fx-08: -155736882
+      slime-fx-09: 1192094619
+      slime-fx-10: -921746317
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/slime-fx.png
+  uploadId: 1070856

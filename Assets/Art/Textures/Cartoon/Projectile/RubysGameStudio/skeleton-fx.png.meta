@@ -1,0 +1,525 @@
+fileFormatVersion: 2
+guid: 180ff0dbfd18bfd41ab7b1eed2672778
+labels:
+- Cartoon
+- Projectile
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7569865754869321259
+    second: skeleton-fx_0
+  - first:
+      213: 4402078920976119076
+    second: skeleton-fx_1
+  - first:
+      213: 3134715738170428401
+    second: skeleton-fx_2
+  - first:
+      213: -464031890909341273
+    second: skeleton-fx_3
+  - first:
+      213: 5017902467803000693
+    second: skeleton-fx_4
+  - first:
+      213: 6996281190761184146
+    second: skeleton-fx_5
+  - first:
+      213: -4175210638640068176
+    second: skeleton-fx_6
+  - first:
+      213: -7063995301636567092
+    second: skeleton-fx_7
+  - first:
+      213: 3905615593322061834
+    second: skeleton-fx_8
+  - first:
+      213: -2211709322222103096
+    second: skeleton-fx_9
+  - first:
+      213: -9109621823399690443
+    second: skeleton-fx_10
+  - first:
+      213: 8332081429826219616
+    second: skeleton-fx_11
+  - first:
+      213: -2575853102351029489
+    second: skeleton-fx_12
+  - first:
+      213: -6781438471134180915
+    second: skeleton-fx_13
+  - first:
+      213: -5631159926587867815
+    second: skeleton-fx_14
+  - first:
+      213: -6483280781518093996
+    second: skeleton-fx_15
+  - first:
+      213: -5195449895233246960
+    second: skeleton-fx_16
+  - first:
+      213: -4592994002410594357
+    second: skeleton-fx_17
+  - first:
+      213: -7088443880640256852
+    second: skeleton-fx_18
+  - first:
+      213: -8991802937901362990
+    second: skeleton-fx_19
+  - first:
+      213: 9054617151822986973
+    second: skeleton-fx_20
+  - first:
+      213: 1720752085202834981
+    second: skeleton-fx_21
+  - first:
+      213: 706215601740765691
+    second: skeleton-fx_22
+  - first:
+      213: -8914477176117764196
+    second: skeleton-fx_23
+  - first:
+      213: -8749629436050817339
+    second: skeleton-fx_24
+  - first:
+      213: -4935080092453623153
+    second: skeleton-fx_25
+  - first:
+      213: 7290408654407698930
+    second: skeleton-fx_26
+  - first:
+      213: 2497954019146823712
+    second: skeleton-fx_27
+  - first:
+      213: -9058444444105181201
+    second: skeleton-fx_28
+  - first:
+      213: 345599230396178616
+    second: skeleton-fx_29
+  - first:
+      213: 277127644746629007
+    second: skeleton-fx_30
+  - first:
+      213: 818594152522085353
+    second: skeleton-fx_31
+  - first:
+      213: -3787366079148765947
+    second: skeleton-fx_32
+  - first:
+      213: -644292377083790763
+    second: skeleton-fx_33
+  - first:
+      213: 1241635340458573480
+    second: skeleton-fx_34
+  - first:
+      213: -8905561182821869519
+    second: skeleton-fx_35
+  - first:
+      213: 8182265916441864659
+    second: skeleton-fx_36
+  - first:
+      213: -7405800029934452275
+    second: skeleton-fx_37
+  - first:
+      213: 5424403387044341621
+    second: skeleton-fx_38
+  - first:
+      213: -1540414986699669531
+    second: skeleton-fx_39
+  - first:
+      213: -9098074219358719258
+    second: skeleton-fx_40
+  - first:
+      213: 4101410230038995152
+    second: skeleton-fx_41
+  - first:
+      213: 7805209063658793283
+    second: skeleton-fx_42
+  - first:
+      213: 7664403408676034700
+    second: skeleton-fx_43
+  - first:
+      213: -3863845452591732641
+    second: skeleton-fx_44
+  - first:
+      213: 112825919291930829
+    second: skeleton-fx_45
+  - first:
+      213: -6481816809566289770
+    second: skeleton-fx_46
+  - first:
+      213: -7964227834514879426
+    second: skeleton-fx_47
+  - first:
+      213: 1502387443706151381
+    second: skeleton-fx_48
+  - first:
+      213: 4722059175198699970
+    second: skeleton-fx_49
+  - first:
+      213: 4330347315279625667
+    second: skeleton-fx_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: skeleton-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5210c94cfe677770bc41b2c07464f61
+      internalID: 542479501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a45ae2870052d6f32924c7d4a7a7b476
+      internalID: -1984180782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c67d90f97df0104eb8938252aed55dd
+      internalID: 1687614680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4743defef9237425db0da259b6a76b63
+      internalID: 1012907121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f42073fa6f848130ab20b284958b24d
+      internalID: 576554614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd96c1e0cbaa90fca847de9f726a4eb9
+      internalID: 294777448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e54238904a260af38c2e617fb05eed50
+      internalID: -1829144447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea4771a910412101debe12ffc39e6042
+      internalID: -674366990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f2b9012e656d18f55437542133a8874
+      internalID: -1500711738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 896634b023419c7209c865ecc872f3a7
+      internalID: -633397530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 977acc3ad42c5e9428eb7fee22beeddc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      skeleton-fx-01: 542479501
+      skeleton-fx-02: -1984180782
+      skeleton-fx-03: 1687614680
+      skeleton-fx-04: 1012907121
+      skeleton-fx-05: 576554614
+      skeleton-fx-06: 294777448
+      skeleton-fx-07: -1829144447
+      skeleton-fx-08: -674366990
+      skeleton-fx-09: -1500711738
+      skeleton-fx-10: -633397530
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/skeleton-fx.png
+  uploadId: 1070856

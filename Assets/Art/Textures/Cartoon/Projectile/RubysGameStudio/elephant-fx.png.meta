@@ -1,0 +1,495 @@
+fileFormatVersion: 2
+guid: 8778c4bd6a0016445b69104b10445fa5
+labels:
+- Cartoon
+- Projectile
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1397831489054645546
+    second: elephant-fx_0
+  - first:
+      213: -4754006670697295882
+    second: elephant-fx_1
+  - first:
+      213: -5548793741364337597
+    second: elephant-fx_2
+  - first:
+      213: -2726714259384466692
+    second: elephant-fx_3
+  - first:
+      213: 4831884195920295367
+    second: elephant-fx_4
+  - first:
+      213: -3346628580718782756
+    second: elephant-fx_5
+  - first:
+      213: 4165057058751740438
+    second: elephant-fx_6
+  - first:
+      213: -2052017240486415376
+    second: elephant-fx_7
+  - first:
+      213: -110966768883686554
+    second: elephant-fx_8
+  - first:
+      213: -9202104189409164395
+    second: elephant-fx_9
+  - first:
+      213: 4087012946058842356
+    second: elephant-fx_10
+  - first:
+      213: 4410588253718638482
+    second: elephant-fx_11
+  - first:
+      213: 4591629520476013976
+    second: elephant-fx_12
+  - first:
+      213: -3655613765153743957
+    second: elephant-fx_13
+  - first:
+      213: -9032414725441117857
+    second: elephant-fx_14
+  - first:
+      213: -1377867899968892468
+    second: elephant-fx_15
+  - first:
+      213: 4212244423283601983
+    second: elephant-fx_16
+  - first:
+      213: -5701622374429987540
+    second: elephant-fx_17
+  - first:
+      213: 4384235015414025839
+    second: elephant-fx_18
+  - first:
+      213: 919454116249318137
+    second: elephant-fx_19
+  - first:
+      213: 468366080404765353
+    second: elephant-fx_20
+  - first:
+      213: 5080160781201813155
+    second: elephant-fx_21
+  - first:
+      213: -4656238431047116529
+    second: elephant-fx_22
+  - first:
+      213: 6748052434721783609
+    second: elephant-fx_23
+  - first:
+      213: -1484433045555753583
+    second: elephant-fx_24
+  - first:
+      213: 5428196102895210273
+    second: elephant-fx_25
+  - first:
+      213: -3403182925409530513
+    second: elephant-fx_26
+  - first:
+      213: -8300827884385572036
+    second: elephant-fx_27
+  - first:
+      213: -1718609336921572759
+    second: elephant-fx_28
+  - first:
+      213: -2016901914659954784
+    second: elephant-fx_29
+  - first:
+      213: -3725902776986501197
+    second: elephant-fx_30
+  - first:
+      213: 3566796522333041818
+    second: elephant-fx_31
+  - first:
+      213: 4451975564981505442
+    second: elephant-fx_32
+  - first:
+      213: 483700241832670947
+    second: elephant-fx_33
+  - first:
+      213: 902277952112912201
+    second: elephant-fx_34
+  - first:
+      213: 6361485161486020467
+    second: elephant-fx_35
+  - first:
+      213: -5453893966622527016
+    second: elephant-fx_36
+  - first:
+      213: 8044594430399948719
+    second: elephant-fx_37
+  - first:
+      213: 7417646243677257896
+    second: elephant-fx_38
+  - first:
+      213: -590931997769339725
+    second: elephant-fx_39
+  - first:
+      213: -3561188750468680347
+    second: elephant-fx_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: elephant-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcf5887f164840426665fa5425ad4030
+      internalID: 1802473122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elephant-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0873cb47f40e5e5d98c16d65ce176b3
+      internalID: -830469628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elephant-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b3868495a328338f4c415da72c02f21
+      internalID: 252386284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elephant-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83c69ec45f1526e5896c65bc01ac23eb
+      internalID: 1532089741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elephant-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d173c50a11239539302467dc4af2777
+      internalID: -400708699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elephant-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88c2f7d40fa6ea643ced210ec996a57f
+      internalID: -1773360733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elephant-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c9c70c7ef51f95abd0f3cf9974e5bb2
+      internalID: 1833152639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elephant-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4016808486056d5c3cb6d2962083d3e
+      internalID: -663158543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elephant-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a37bfe679099acc8552fe69a8cf5965f
+      internalID: 94666666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elephant-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84fe15b5dce400f0b5c95e2c97403cf6
+      internalID: -1434500149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a1d447029e0655e4fbdb07107e6d4d6a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      elephant-fx-01: 1802473122
+      elephant-fx-02: -830469628
+      elephant-fx-03: 252386284
+      elephant-fx-04: 1532089741
+      elephant-fx-05: -400708699
+      elephant-fx-06: -1773360733
+      elephant-fx-07: 1833152639
+      elephant-fx-08: -663158543
+      elephant-fx-09: 94666666
+      elephant-fx-10: -1434500149
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/elephant-fx.png
+  uploadId: 1070856

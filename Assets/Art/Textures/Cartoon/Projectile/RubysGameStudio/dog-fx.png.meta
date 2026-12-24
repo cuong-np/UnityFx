@@ -1,0 +1,510 @@
+fileFormatVersion: 2
+guid: 5510933df01a13e46955f37695d27125
+labels:
+- Cartoon
+- Projectile
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1123121881579534708
+    second: dog-fx_0
+  - first:
+      213: -8290788904470259429
+    second: dog-fx_1
+  - first:
+      213: -375211105247583002
+    second: dog-fx_2
+  - first:
+      213: 712998404752883794
+    second: dog-fx_3
+  - first:
+      213: 3171403080864342596
+    second: dog-fx_4
+  - first:
+      213: -7419341779216833927
+    second: dog-fx_5
+  - first:
+      213: -5804332594594269839
+    second: dog-fx_6
+  - first:
+      213: -4889968971929710866
+    second: dog-fx_7
+  - first:
+      213: -5472154900259732429
+    second: dog-fx_8
+  - first:
+      213: -1561600583868044138
+    second: dog-fx_9
+  - first:
+      213: 7731007819337508983
+    second: dog-fx_10
+  - first:
+      213: -4624747065538674696
+    second: dog-fx_11
+  - first:
+      213: 5480994768312045832
+    second: dog-fx_12
+  - first:
+      213: 1684387756674234599
+    second: dog-fx_13
+  - first:
+      213: -733879761274597253
+    second: dog-fx_14
+  - first:
+      213: -8531668101103782595
+    second: dog-fx_15
+  - first:
+      213: -5209546273578056975
+    second: dog-fx_16
+  - first:
+      213: -786134478515423195
+    second: dog-fx_17
+  - first:
+      213: -7463587200532505136
+    second: dog-fx_18
+  - first:
+      213: 4744439013066526261
+    second: dog-fx_19
+  - first:
+      213: 3151937048368863175
+    second: dog-fx_20
+  - first:
+      213: 2839731551488762619
+    second: dog-fx_21
+  - first:
+      213: -2344928657368598347
+    second: dog-fx_22
+  - first:
+      213: -7234100859875832941
+    second: dog-fx_23
+  - first:
+      213: 1552666119853448304
+    second: dog-fx_24
+  - first:
+      213: -3847484687850970504
+    second: dog-fx_25
+  - first:
+      213: 8920016257185832851
+    second: dog-fx_26
+  - first:
+      213: 8416011515863118402
+    second: dog-fx_27
+  - first:
+      213: -9223082991453672821
+    second: dog-fx_28
+  - first:
+      213: 3706803357175014926
+    second: dog-fx_29
+  - first:
+      213: -667001108189296550
+    second: dog-fx_30
+  - first:
+      213: -290481855103864279
+    second: dog-fx_31
+  - first:
+      213: 3763565612569922264
+    second: dog-fx_32
+  - first:
+      213: -860881126248170866
+    second: dog-fx_33
+  - first:
+      213: 2468353415909845451
+    second: dog-fx_34
+  - first:
+      213: -1319466555137693009
+    second: dog-fx_35
+  - first:
+      213: -38741063284986121
+    second: dog-fx_36
+  - first:
+      213: 417599684325388559
+    second: dog-fx_37
+  - first:
+      213: 572442118219358129
+    second: dog-fx_38
+  - first:
+      213: 4414691624342066779
+    second: dog-fx_39
+  - first:
+      213: 7353322745278581135
+    second: dog-fx_40
+  - first:
+      213: 453650806475974834
+    second: dog-fx_41
+  - first:
+      213: -3144538305442985506
+    second: dog-fx_42
+  - first:
+      213: -496979978028809716
+    second: dog-fx_43
+  - first:
+      213: 1635469170459038779
+    second: dog-fx_44
+  - first:
+      213: 5664869326260497043
+    second: dog-fx_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dog-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d59da12ae6fd433a9062a8f33d01be38
+      internalID: 1969448105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbe285cd1d7478d923d0a155d503fd10
+      internalID: 634076489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c7782406560bb7efdf644ce5cdda119
+      internalID: -636026872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62c2cd4658888c5bf9cb81fc1eb41953
+      internalID: -258559151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa7f61defbbf8247a5407d77ab0b295d
+      internalID: 1563358276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa6b5930593583a72e8f49146b47030e
+      internalID: 1372774819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6ffb6b5b58a169cd92a1bf90ffee386
+      internalID: 1248792597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfc4b1563ef56a252fd980392f990990
+      internalID: -81854545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce1addb88a40b56dd75187a0dcf8f7c4
+      internalID: -2085560664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2e9d3625aa9b0f8dab50c7bd9ef09cf
+      internalID: 259800190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e48fcf5479d86849b2fa15852778407
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dog-fx-01: 1969448105
+      dog-fx-02: 634076489
+      dog-fx-03: -636026872
+      dog-fx-04: -258559151
+      dog-fx-05: 1563358276
+      dog-fx-06: 1372774819
+      dog-fx-07: 1248792597
+      dog-fx-08: -81854545
+      dog-fx-09: -2085560664
+      dog-fx-10: 259800190
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/dog-fx.png
+  uploadId: 1070856

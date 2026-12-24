@@ -1,0 +1,477 @@
+fileFormatVersion: 2
+guid: e0efd03ef2f054a48b8d6cdc499e0204
+labels:
+- Cartoon
+- Emoji
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7291671650728635784
+    second: sweat-drop-fx_0
+  - first:
+      213: -6848448015948774670
+    second: sweat-drop-fx_1
+  - first:
+      213: 4614998793003528274
+    second: sweat-drop-fx_2
+  - first:
+      213: -8875961996081951537
+    second: sweat-drop-fx_3
+  - first:
+      213: 8789006973867428589
+    second: sweat-drop-fx_4
+  - first:
+      213: -9156949130085228626
+    second: sweat-drop-fx_5
+  - first:
+      213: 4872940901074638296
+    second: sweat-drop-fx_6
+  - first:
+      213: -6312725625722524339
+    second: sweat-drop-fx_7
+  - first:
+      213: 9157361474618326968
+    second: sweat-drop-fx_8
+  - first:
+      213: 7925332891369542598
+    second: sweat-drop-fx_9
+  - first:
+      213: -1311281391347453074
+    second: sweat-drop-fx_10
+  - first:
+      213: 4929761569382787599
+    second: sweat-drop-fx_11
+  - first:
+      213: 1599406283337319790
+    second: sweat-drop-fx_12
+  - first:
+      213: 4677870865470405255
+    second: sweat-drop-fx_13
+  - first:
+      213: 5987596887463887222
+    second: sweat-drop-fx_14
+  - first:
+      213: 7421541798818515761
+    second: sweat-drop-fx_15
+  - first:
+      213: 2279972676884810268
+    second: sweat-drop-fx_16
+  - first:
+      213: -4576358538189717295
+    second: sweat-drop-fx_17
+  - first:
+      213: 6480053171478825236
+    second: sweat-drop-fx_18
+  - first:
+      213: 4266047234323159088
+    second: sweat-drop-fx_19
+  - first:
+      213: 2357521806761670000
+    second: sweat-drop-fx_20
+  - first:
+      213: 1497789197714781529
+    second: sweat-drop-fx_21
+  - first:
+      213: -2613836619676378235
+    second: sweat-drop-fx_22
+  - first:
+      213: -3359606121608348240
+    second: sweat-drop-fx_23
+  - first:
+      213: 7900758159218546270
+    second: sweat-drop-fx_24
+  - first:
+      213: 4341071434617124695
+    second: sweat-drop-fx_25
+  - first:
+      213: 4330030126141256558
+    second: sweat-drop-fx_26
+  - first:
+      213: -7306205648381955942
+    second: sweat-drop-fx_27
+  - first:
+      213: 8023083615227179299
+    second: sweat-drop-fx_28
+  - first:
+      213: -5728450696271596855
+    second: sweat-drop-fx_29
+  - first:
+      213: 8363180027220322454
+    second: sweat-drop-fx_30
+  - first:
+      213: -7638335294391474411
+    second: sweat-drop-fx_31
+  - first:
+      213: -5233500697062555107
+    second: sweat-drop-fx_32
+  - first:
+      213: -8753677318237139990
+    second: sweat-drop-fx_33
+  - first:
+      213: 6443169135004356265
+    second: sweat-drop-fx_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sweat-drop-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0977ac2cc6f9e58c1269776432b2e84d
+      internalID: 620697322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sweat-drop-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c655c7d4986e7ae03110599bfa43d3a
+      internalID: 1959735937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sweat-drop-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f6b3844742c2c9bfcdfe74b11c41df4
+      internalID: -1779765379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sweat-drop-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95ba8065f0e6702e5d12552da6bbd954
+      internalID: -410116479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sweat-drop-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb5e749ac6e0576c4bd4fa42ce765c1c
+      internalID: 843530024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sweat-drop-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 966beda29f0653bcb75632895c60cfdc
+      internalID: -639492642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sweat-drop-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d88fc1cfdfaea5339f0a5f6e7b05bea2
+      internalID: -1163745362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sweat-drop-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e264a30948550ea857b6a634ac78709b
+      internalID: 116238361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sweat-drop-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49237cea6d2caa29597aa54727193764
+      internalID: 212982337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sweat-drop-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a861dc5fd082e12b9259194b3e6cceaf
+      internalID: -180665215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 11b0e6c3d14eee94a8a77fce1e7a740b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sweat-drop-fx-01: 620697322
+      sweat-drop-fx-02: 1959735937
+      sweat-drop-fx-03: -1779765379
+      sweat-drop-fx-04: -410116479
+      sweat-drop-fx-05: 843530024
+      sweat-drop-fx-06: -639492642
+      sweat-drop-fx-07: -1163745362
+      sweat-drop-fx-08: 116238361
+      sweat-drop-fx-09: 212982337
+      sweat-drop-fx-10: -180665215
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/sweat-drop-fx.png
+  uploadId: 1070856

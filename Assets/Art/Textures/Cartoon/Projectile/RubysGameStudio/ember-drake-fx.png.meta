@@ -1,0 +1,486 @@
+fileFormatVersion: 2
+guid: df6ca6800dae8ce449fa55118fb64db2
+labels:
+- Cartoon
+- Projectile
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7682800026837693345
+    second: ember-drake-fx_0
+  - first:
+      213: 8963053888830930715
+    second: ember-drake-fx_1
+  - first:
+      213: -3959700752925874181
+    second: ember-drake-fx_2
+  - first:
+      213: -1395600036155374726
+    second: ember-drake-fx_3
+  - first:
+      213: 2087504302870404436
+    second: ember-drake-fx_4
+  - first:
+      213: -5256119534251611526
+    second: ember-drake-fx_5
+  - first:
+      213: -7425999689430493282
+    second: ember-drake-fx_6
+  - first:
+      213: 1077213466291549547
+    second: ember-drake-fx_7
+  - first:
+      213: -9181730757485060745
+    second: ember-drake-fx_8
+  - first:
+      213: 2920972694066321701
+    second: ember-drake-fx_9
+  - first:
+      213: -4076523876109190135
+    second: ember-drake-fx_10
+  - first:
+      213: -5956368596811414079
+    second: ember-drake-fx_11
+  - first:
+      213: 2472362517018509889
+    second: ember-drake-fx_12
+  - first:
+      213: 5211523031148913462
+    second: ember-drake-fx_13
+  - first:
+      213: 352179213395945149
+    second: ember-drake-fx_14
+  - first:
+      213: 2377424109852511931
+    second: ember-drake-fx_15
+  - first:
+      213: -7509835943929597111
+    second: ember-drake-fx_16
+  - first:
+      213: 2591801665525931436
+    second: ember-drake-fx_17
+  - first:
+      213: 136457069467287485
+    second: ember-drake-fx_18
+  - first:
+      213: 3428723846240226858
+    second: ember-drake-fx_19
+  - first:
+      213: -8475122746310970542
+    second: ember-drake-fx_20
+  - first:
+      213: -5994937275473355156
+    second: ember-drake-fx_21
+  - first:
+      213: 6480490287791545653
+    second: ember-drake-fx_22
+  - first:
+      213: 626700987200649141
+    second: ember-drake-fx_23
+  - first:
+      213: -8538424855019647912
+    second: ember-drake-fx_24
+  - first:
+      213: 5229086564911451021
+    second: ember-drake-fx_25
+  - first:
+      213: 8565331019248823569
+    second: ember-drake-fx_26
+  - first:
+      213: 4496247806630214634
+    second: ember-drake-fx_27
+  - first:
+      213: -5916938232462430938
+    second: ember-drake-fx_28
+  - first:
+      213: -3455367344270947470
+    second: ember-drake-fx_29
+  - first:
+      213: 6874631668372705525
+    second: ember-drake-fx_30
+  - first:
+      213: -6560018313251110093
+    second: ember-drake-fx_31
+  - first:
+      213: -8620037339898964850
+    second: ember-drake-fx_32
+  - first:
+      213: -868425832770747641
+    second: ember-drake-fx_33
+  - first:
+      213: -4091211069298019111
+    second: ember-drake-fx_34
+  - first:
+      213: -5204861993694753494
+    second: ember-drake-fx_35
+  - first:
+      213: 5403632514584093448
+    second: ember-drake-fx_36
+  - first:
+      213: 3684602500353154056
+    second: ember-drake-fx_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ember-drake-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e3cd501fa3adb2fce182a28dd89c7f9
+      internalID: 1943362255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ember-drake-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff76bc39315b23342861668cdefc9b90
+      internalID: -1664434409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ember-drake-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50bc0b466766c96bdbca06da408fd9de
+      internalID: -1259451910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ember-drake-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a841829906bd72e5e617b8c2c7b86b32
+      internalID: -967885320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ember-drake-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7793e2237c4c3959a0f12bda1e953b48
+      internalID: -506907329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ember-drake-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 111eb548a5a137687b332ea1b4a80e5e
+      internalID: -631923401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ember-drake-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f0ef0fe0ad75ac97855836d24c2755f
+      internalID: 338248414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ember-drake-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a94945bc16721e3ea71d83c82ad2febd
+      internalID: -1851091157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ember-drake-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd233c47ac1d137b2a127b9928462af9
+      internalID: -105048007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ember-drake-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5002a011178584e76604910e010b96e5
+      internalID: -927924338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 48440cc1efc6d5648bcb3486dfa0e751
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ember-drake-fx-01: 1943362255
+      ember-drake-fx-02: -1664434409
+      ember-drake-fx-03: -1259451910
+      ember-drake-fx-04: -967885320
+      ember-drake-fx-05: -506907329
+      ember-drake-fx-06: -631923401
+      ember-drake-fx-07: 338248414
+      ember-drake-fx-08: -1851091157
+      ember-drake-fx-09: -105048007
+      ember-drake-fx-10: -927924338
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/ember-drake-fx.png
+  uploadId: 1070856

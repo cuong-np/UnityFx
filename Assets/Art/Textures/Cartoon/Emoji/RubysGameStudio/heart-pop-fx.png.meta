@@ -1,0 +1,486 @@
+fileFormatVersion: 2
+guid: 3eb4285da052c5747ad20a219fd41a77
+labels:
+- Cartoon
+- Emoji
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7454200146544928689
+    second: heart-pop-fx_0
+  - first:
+      213: 8883254110719712391
+    second: heart-pop-fx_1
+  - first:
+      213: -6157334494747887034
+    second: heart-pop-fx_2
+  - first:
+      213: -6658346453400579939
+    second: heart-pop-fx_3
+  - first:
+      213: -947332246604511648
+    second: heart-pop-fx_4
+  - first:
+      213: 7091130156439114595
+    second: heart-pop-fx_5
+  - first:
+      213: -2290504347614393547
+    second: heart-pop-fx_6
+  - first:
+      213: 8550954469583351992
+    second: heart-pop-fx_7
+  - first:
+      213: 7919748122792542649
+    second: heart-pop-fx_8
+  - first:
+      213: 7369395395819517142
+    second: heart-pop-fx_9
+  - first:
+      213: -1184833823426535371
+    second: heart-pop-fx_10
+  - first:
+      213: 9142186178920887396
+    second: heart-pop-fx_11
+  - first:
+      213: -3463546172967485053
+    second: heart-pop-fx_12
+  - first:
+      213: -4910439965956658386
+    second: heart-pop-fx_13
+  - first:
+      213: -8401961729503318493
+    second: heart-pop-fx_14
+  - first:
+      213: -7471458630515867195
+    second: heart-pop-fx_15
+  - first:
+      213: -6186564302288190288
+    second: heart-pop-fx_16
+  - first:
+      213: -1139198363094067501
+    second: heart-pop-fx_17
+  - first:
+      213: -4238027610080919107
+    second: heart-pop-fx_18
+  - first:
+      213: -7778867211253334521
+    second: heart-pop-fx_19
+  - first:
+      213: -34880594003710820
+    second: heart-pop-fx_20
+  - first:
+      213: -2020093577037751416
+    second: heart-pop-fx_21
+  - first:
+      213: 6632543402949467186
+    second: heart-pop-fx_22
+  - first:
+      213: 1880932284720719924
+    second: heart-pop-fx_23
+  - first:
+      213: 3899782739288204030
+    second: heart-pop-fx_24
+  - first:
+      213: -654013276962608332
+    second: heart-pop-fx_25
+  - first:
+      213: -3387874258347965601
+    second: heart-pop-fx_26
+  - first:
+      213: -6469894518036643629
+    second: heart-pop-fx_27
+  - first:
+      213: 5795159974131868703
+    second: heart-pop-fx_28
+  - first:
+      213: 6260965402541442619
+    second: heart-pop-fx_29
+  - first:
+      213: 508974819188024380
+    second: heart-pop-fx_30
+  - first:
+      213: -5466328869573894212
+    second: heart-pop-fx_31
+  - first:
+      213: -4023052146278847742
+    second: heart-pop-fx_32
+  - first:
+      213: -4766667943967956225
+    second: heart-pop-fx_33
+  - first:
+      213: 4624668964174970922
+    second: heart-pop-fx_34
+  - first:
+      213: 7538839025566109201
+    second: heart-pop-fx_35
+  - first:
+      213: -2750540288242888356
+    second: heart-pop-fx_36
+  - first:
+      213: -7799004296422247626
+    second: heart-pop-fx_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: heart-pop-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8c8a7e6988b4e45c69920ce83bc2714
+      internalID: -2082526876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pop-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88ce7517b1c36ed61cb4274dcb508c59
+      internalID: 1737593506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pop-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f07a8dd8d191fd72e0954a703bad88a
+      internalID: 557305866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pop-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18d7e98cb0317af6b5c18a73f82fedad
+      internalID: -327904994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pop-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71642eddbc6b3bb6a3e61a2c74466113
+      internalID: -607274155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pop-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bdbbdba2580d3c93d4e97759ff8cf77
+      internalID: -929773375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pop-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5bacf157bcd29c3bc6695740d12204c
+      internalID: -818052733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pop-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbb263b9cafefa1567f057a37a856554
+      internalID: -997101590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pop-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d5dd1daf048ba9cf1753f1425c79e77
+      internalID: 722599773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heart-pop-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e654805c090c0591938c533cff643688
+      internalID: 370372212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d8686270390fae641a5f9975f860c06d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      heart-pop-fx-01: -2082526876
+      heart-pop-fx-02: 1737593506
+      heart-pop-fx-03: 557305866
+      heart-pop-fx-04: -327904994
+      heart-pop-fx-05: -607274155
+      heart-pop-fx-06: -929773375
+      heart-pop-fx-07: -818052733
+      heart-pop-fx-08: -997101590
+      heart-pop-fx-09: 722599773
+      heart-pop-fx-10: 370372212
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/heart-pop-fx.png
+  uploadId: 1070856

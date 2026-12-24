@@ -1,0 +1,489 @@
+fileFormatVersion: 2
+guid: 3603cc57e31834941b1015a0a2986860
+labels:
+- Cartoon
+- Impact
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8935470989601745378
+    second: surprise-burst-fx_0
+  - first:
+      213: -2707715378321843666
+    second: surprise-burst-fx_1
+  - first:
+      213: 7224296700501410104
+    second: surprise-burst-fx_2
+  - first:
+      213: -5646437978231675739
+    second: surprise-burst-fx_3
+  - first:
+      213: 8724530681544147053
+    second: surprise-burst-fx_4
+  - first:
+      213: 644832867512793341
+    second: surprise-burst-fx_5
+  - first:
+      213: -5789129492850026622
+    second: surprise-burst-fx_6
+  - first:
+      213: 7147272381395960935
+    second: surprise-burst-fx_7
+  - first:
+      213: -2532404755192398676
+    second: surprise-burst-fx_8
+  - first:
+      213: 2489935651031223039
+    second: surprise-burst-fx_9
+  - first:
+      213: -1835018365350449154
+    second: surprise-burst-fx_10
+  - first:
+      213: -1487074564569886720
+    second: surprise-burst-fx_11
+  - first:
+      213: 7785658487007836713
+    second: surprise-burst-fx_12
+  - first:
+      213: -1089258170873508985
+    second: surprise-burst-fx_13
+  - first:
+      213: 7030680177689547630
+    second: surprise-burst-fx_14
+  - first:
+      213: -7988708940948959689
+    second: surprise-burst-fx_15
+  - first:
+      213: -4619491214079572321
+    second: surprise-burst-fx_16
+  - first:
+      213: -5440598065972433935
+    second: surprise-burst-fx_17
+  - first:
+      213: -9095023030842964323
+    second: surprise-burst-fx_18
+  - first:
+      213: 5756193911864084756
+    second: surprise-burst-fx_19
+  - first:
+      213: -3601604244253120362
+    second: surprise-burst-fx_20
+  - first:
+      213: 1012115540395559390
+    second: surprise-burst-fx_21
+  - first:
+      213: 8540358133569440678
+    second: surprise-burst-fx_22
+  - first:
+      213: 1264616527560643059
+    second: surprise-burst-fx_23
+  - first:
+      213: 1247751681783012553
+    second: surprise-burst-fx_24
+  - first:
+      213: -8097296208283316727
+    second: surprise-burst-fx_25
+  - first:
+      213: -4314985610461271365
+    second: surprise-burst-fx_26
+  - first:
+      213: -6589492771603147856
+    second: surprise-burst-fx_27
+  - first:
+      213: 8311596851574518587
+    second: surprise-burst-fx_28
+  - first:
+      213: -6763294079481166379
+    second: surprise-burst-fx_29
+  - first:
+      213: 949977024701099774
+    second: surprise-burst-fx_30
+  - first:
+      213: 5171114679965359824
+    second: surprise-burst-fx_31
+  - first:
+      213: 8476967127605247655
+    second: surprise-burst-fx_32
+  - first:
+      213: 7816618814166892004
+    second: surprise-burst-fx_33
+  - first:
+      213: -3239923614990362427
+    second: surprise-burst-fx_34
+  - first:
+      213: -3436520825304597380
+    second: surprise-burst-fx_35
+  - first:
+      213: 3417156385982802309
+    second: surprise-burst-fx_36
+  - first:
+      213: 7344926179443839621
+    second: surprise-burst-fx_37
+  - first:
+      213: -6345238426549640443
+    second: surprise-burst-fx_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: surprise-burst-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 259b7d2f5316a8b97d02bffc287902f6
+      internalID: -1087251594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: surprise-burst-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ac1b02f84e027cb91a0bc6cdcba11ac
+      internalID: 1277322517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: surprise-burst-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edf17319cdef8e1357d11a78642aeeaf
+      internalID: 1179639485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: surprise-burst-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e2ed55f16c3d836d148eaf347408a21
+      internalID: 1847832825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: surprise-burst-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5eafda08450205c8f023ae7f6cc0bff
+      internalID: -577928210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: surprise-burst-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00b325d2881e5e352d21248fc9540a83
+      internalID: 1069866606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: surprise-burst-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 707877f76dde532141f9b9bd2edfcaf8
+      internalID: 1208555643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: surprise-burst-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3826319ff91abae48d7fa0bf7eaf493a
+      internalID: 326184551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: surprise-burst-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d420da9fe7bba2cbe2dacdc0c309903
+      internalID: -1356439006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: surprise-burst-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aa7b8cacc8674c84921f53c784de7f7
+      internalID: 2094014695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c3cd8c492a2b0c842b398b1bbd357985
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      surprise-burst-fx-01: -1087251594
+      surprise-burst-fx-02: 1277322517
+      surprise-burst-fx-03: 1179639485
+      surprise-burst-fx-04: 1847832825
+      surprise-burst-fx-05: -577928210
+      surprise-burst-fx-06: 1069866606
+      surprise-burst-fx-07: 1208555643
+      surprise-burst-fx-08: 326184551
+      surprise-burst-fx-09: -1356439006
+      surprise-burst-fx-10: 2094014695
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/surprise-burst-fx.png
+  uploadId: 1070856

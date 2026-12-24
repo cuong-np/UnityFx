@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: 282b1a7e2deb55248acee06628bed1db
+labels:
+- Cartoon
+- Projectile
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2380114907720963757
+    second: frost-wyvern-fx_0
+  - first:
+      213: 4186279904367275507
+    second: frost-wyvern-fx_1
+  - first:
+      213: 7608069156868730886
+    second: frost-wyvern-fx_2
+  - first:
+      213: -6689147490219816297
+    second: frost-wyvern-fx_3
+  - first:
+      213: -6825904957413403854
+    second: frost-wyvern-fx_4
+  - first:
+      213: -5478296614154398797
+    second: frost-wyvern-fx_5
+  - first:
+      213: 8949855255906870775
+    second: frost-wyvern-fx_6
+  - first:
+      213: 2496784200886651324
+    second: frost-wyvern-fx_7
+  - first:
+      213: -6595327798534425288
+    second: frost-wyvern-fx_8
+  - first:
+      213: 1456171121913125041
+    second: frost-wyvern-fx_9
+  - first:
+      213: 2990349440563184620
+    second: frost-wyvern-fx_10
+  - first:
+      213: -6643872670763696371
+    second: frost-wyvern-fx_11
+  - first:
+      213: 3541961746619204951
+    second: frost-wyvern-fx_12
+  - first:
+      213: -3986580484033788972
+    second: frost-wyvern-fx_13
+  - first:
+      213: 1013877375765678031
+    second: frost-wyvern-fx_14
+  - first:
+      213: -786271297073611298
+    second: frost-wyvern-fx_15
+  - first:
+      213: -300140150490367478
+    second: frost-wyvern-fx_16
+  - first:
+      213: 5361912938367005643
+    second: frost-wyvern-fx_17
+  - first:
+      213: 7045568020489530728
+    second: frost-wyvern-fx_18
+  - first:
+      213: 7028044153088595137
+    second: frost-wyvern-fx_19
+  - first:
+      213: -8809339782565357829
+    second: frost-wyvern-fx_20
+  - first:
+      213: 6665997000110771256
+    second: frost-wyvern-fx_21
+  - first:
+      213: 2020859964334848991
+    second: frost-wyvern-fx_22
+  - first:
+      213: 1854955949053407843
+    second: frost-wyvern-fx_23
+  - first:
+      213: 603661952759100129
+    second: frost-wyvern-fx_24
+  - first:
+      213: 6852260248097426614
+    second: frost-wyvern-fx_25
+  - first:
+      213: -5605146131960188000
+    second: frost-wyvern-fx_26
+  - first:
+      213: 7704412258090386794
+    second: frost-wyvern-fx_27
+  - first:
+      213: 702950512153270528
+    second: frost-wyvern-fx_28
+  - first:
+      213: -44807461646435487
+    second: frost-wyvern-fx_29
+  - first:
+      213: -2854021155126760064
+    second: frost-wyvern-fx_30
+  - first:
+      213: -5721315721981079449
+    second: frost-wyvern-fx_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: frost-wyvern-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a756d1035c530589a778384cb96edc6
+      internalID: 125658486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-wyvern-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 949d571e920267dc6fefadc060267909
+      internalID: -486564908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-wyvern-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c928934d219efcd4b2890fa888b38d34
+      internalID: -1191696543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-wyvern-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 719283b2165d15aed87aafa0265c7d21
+      internalID: -1477859487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-wyvern-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3ac5d190dc47ce903d50ec510a0cab2
+      internalID: 336560842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-wyvern-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c0d137989f163ecf9c535ebce78d4b1
+      internalID: 1162452634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-wyvern-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ded8f0b7ed47c7b75bd749301cd142e
+      internalID: -157909862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-wyvern-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ea21332ad5bd270c852891487493adb
+      internalID: 1364669124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-wyvern-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeebecdc9201619c1f220e723e8072ec
+      internalID: 1362989253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost-wyvern-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31a84ef4fc6949eb9543e54723e5f531
+      internalID: 243085759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 11f2afd0d27174142bc49c9c3b110c66
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      frost-wyvern-fx-01: 125658486
+      frost-wyvern-fx-02: -486564908
+      frost-wyvern-fx-03: -1191696543
+      frost-wyvern-fx-04: -1477859487
+      frost-wyvern-fx-05: 336560842
+      frost-wyvern-fx-06: 1162452634
+      frost-wyvern-fx-07: -157909862
+      frost-wyvern-fx-08: 1364669124
+      frost-wyvern-fx-09: 1362989253
+      frost-wyvern-fx-10: 243085759
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/frost-wyvern-fx.png
+  uploadId: 1070856

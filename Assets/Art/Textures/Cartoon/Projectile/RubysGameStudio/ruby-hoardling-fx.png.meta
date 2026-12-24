@@ -1,0 +1,486 @@
+fileFormatVersion: 2
+guid: 6b23d57392c9be04a90ef6bfa2e20ad0
+labels:
+- Cartoon
+- Projectile
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -291473240952807943
+    second: ruby-hoardling-fx_0
+  - first:
+      213: -8422429351991878310
+    second: ruby-hoardling-fx_1
+  - first:
+      213: -6548393195098385269
+    second: ruby-hoardling-fx_2
+  - first:
+      213: -517021230365534751
+    second: ruby-hoardling-fx_3
+  - first:
+      213: 1618701184904625986
+    second: ruby-hoardling-fx_4
+  - first:
+      213: -4738961027859711639
+    second: ruby-hoardling-fx_5
+  - first:
+      213: -1578170564407594321
+    second: ruby-hoardling-fx_6
+  - first:
+      213: -7269088614680401640
+    second: ruby-hoardling-fx_7
+  - first:
+      213: -679891967750998792
+    second: ruby-hoardling-fx_8
+  - first:
+      213: -2206385521077715191
+    second: ruby-hoardling-fx_9
+  - first:
+      213: -1209545292998594398
+    second: ruby-hoardling-fx_10
+  - first:
+      213: -5938065524155523554
+    second: ruby-hoardling-fx_11
+  - first:
+      213: -7530841371216122294
+    second: ruby-hoardling-fx_12
+  - first:
+      213: -2527133014650175301
+    second: ruby-hoardling-fx_13
+  - first:
+      213: -167287985015434617
+    second: ruby-hoardling-fx_14
+  - first:
+      213: -5468587037712268330
+    second: ruby-hoardling-fx_15
+  - first:
+      213: 6634071143538394210
+    second: ruby-hoardling-fx_16
+  - first:
+      213: 2194654794439114968
+    second: ruby-hoardling-fx_17
+  - first:
+      213: -2740997577957783772
+    second: ruby-hoardling-fx_18
+  - first:
+      213: -4068457404633875645
+    second: ruby-hoardling-fx_19
+  - first:
+      213: 8413060469855196859
+    second: ruby-hoardling-fx_20
+  - first:
+      213: -5976094113049343207
+    second: ruby-hoardling-fx_21
+  - first:
+      213: -6366624060328564420
+    second: ruby-hoardling-fx_22
+  - first:
+      213: -5661128067251894416
+    second: ruby-hoardling-fx_23
+  - first:
+      213: 6523335322708917058
+    second: ruby-hoardling-fx_24
+  - first:
+      213: 7656004279454495893
+    second: ruby-hoardling-fx_25
+  - first:
+      213: -1081400373651011007
+    second: ruby-hoardling-fx_26
+  - first:
+      213: 6763312936012209311
+    second: ruby-hoardling-fx_27
+  - first:
+      213: -2408854812058251350
+    second: ruby-hoardling-fx_28
+  - first:
+      213: -8618021128750974771
+    second: ruby-hoardling-fx_29
+  - first:
+      213: -6989846568029572366
+    second: ruby-hoardling-fx_30
+  - first:
+      213: 4112301352625798547
+    second: ruby-hoardling-fx_31
+  - first:
+      213: -9194578009020018668
+    second: ruby-hoardling-fx_32
+  - first:
+      213: 6209750643375656283
+    second: ruby-hoardling-fx_33
+  - first:
+      213: -3750454525899297175
+    second: ruby-hoardling-fx_34
+  - first:
+      213: 695226788988012769
+    second: ruby-hoardling-fx_35
+  - first:
+      213: 7590713230195000556
+    second: ruby-hoardling-fx_36
+  - first:
+      213: -2531036172853203375
+    second: ruby-hoardling-fx_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ruby-hoardling-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d452571e432bd039bc5c4222a5a1556e
+      internalID: 973133840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruby-hoardling-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 904dd0460960eeb904a87a20feacd523
+      internalID: 641191682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruby-hoardling-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3257d3fef8d85cb5cb46033ada480b0e
+      internalID: -1325763287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruby-hoardling-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61cd5c76dbf97257382f5fcf08f7145f
+      internalID: 1110878196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruby-hoardling-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecc40c5e8c847045ef72a97bb4962b03
+      internalID: -1178512589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruby-hoardling-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 516cefe10ca13291d8b8ad1dbf4029d2
+      internalID: 1222557227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruby-hoardling-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74f4979540a689d93bef13150eb95aba
+      internalID: 189247168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruby-hoardling-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 240f9604cdc4592f908b839372399b14
+      internalID: -1751078212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruby-hoardling-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b43ad24aeeb511928396a583a7587c0e
+      internalID: -1520151957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruby-hoardling-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46c18f74bdd66c84eb12fec7f23c443e
+      internalID: -375489482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3c6d4ede2be12d94f8faf2c538b6fbd3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ruby-hoardling-fx-01: 973133840
+      ruby-hoardling-fx-02: 641191682
+      ruby-hoardling-fx-03: -1325763287
+      ruby-hoardling-fx-04: 1110878196
+      ruby-hoardling-fx-05: -1178512589
+      ruby-hoardling-fx-06: 1222557227
+      ruby-hoardling-fx-07: 189247168
+      ruby-hoardling-fx-08: -1751078212
+      ruby-hoardling-fx-09: -1520151957
+      ruby-hoardling-fx-10: -375489482
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/ruby-hoardling-fx.png
+  uploadId: 1070856

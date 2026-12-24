@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 491bd2f8e55e1db45a195465b18740bd
+labels:
+- 3D
+- Stylized
+- Magic
+- HovlMagicEffects
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 247933
+  packageName: Magic Effects FREE
+  packageVersion: 1.6
+  assetPath: Assets/Hovl Studio/Magic effects pack/Prefabs/Environment/Crystal effect blue.prefab
+  uploadId: 762116

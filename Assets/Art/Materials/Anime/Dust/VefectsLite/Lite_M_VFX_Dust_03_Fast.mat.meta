@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 416388eb471a41b4d9653d4df93676c4
+labels:
+- Anime
+- Dust
+- VefectsLite
+- Flipbook
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 395528
+  packageName: Free - HDRP Flipbook VFX Bundle Lite
+  packageVersion: 1.0
+  assetPath: Assets/Vefects/Flipbook VFX Bundle Lite URP/Combat Flipbook VFX URP/_ Lite/Material/Lite_M_VFX_Dust_03_Fast.mat
+  uploadId: 974732

@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 4f5f48059783062448289413e3de2989
+labels:
+- 2D
+- Anime
+- Impact
+- VefectsLite
+- Flipbook
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 395528
+  packageName: Free - HDRP Flipbook VFX Bundle Lite
+  packageVersion: 1.0
+  assetPath: Assets/Vefects/Flipbook VFX Bundle Lite URP/Combat Flipbook VFX URP/_ Lite/Particles/Lite_VFX_Hit_05_Directional_Bunch_Loop_01.prefab
+  uploadId: 974732

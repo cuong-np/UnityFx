@@ -1,0 +1,480 @@
+fileFormatVersion: 2
+guid: 312a29b8e41e0dc4c99a57fcf29e3229
+labels:
+- Cartoon
+- Pickup
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3305537631083213408
+    second: banknotes-fx_0
+  - first:
+      213: 7657045271020465622
+    second: banknotes-fx_1
+  - first:
+      213: 6337071644616864316
+    second: banknotes-fx_2
+  - first:
+      213: 6474973752490243925
+    second: banknotes-fx_3
+  - first:
+      213: -5659424494695236787
+    second: banknotes-fx_4
+  - first:
+      213: 1712369601757732058
+    second: banknotes-fx_5
+  - first:
+      213: 3977309320971531350
+    second: banknotes-fx_6
+  - first:
+      213: -3770187811753939399
+    second: banknotes-fx_7
+  - first:
+      213: 279463278814464538
+    second: banknotes-fx_8
+  - first:
+      213: 5970002026871458948
+    second: banknotes-fx_9
+  - first:
+      213: 8375011106309856273
+    second: banknotes-fx_10
+  - first:
+      213: -2988513232596853532
+    second: banknotes-fx_11
+  - first:
+      213: -3880551428701775619
+    second: banknotes-fx_12
+  - first:
+      213: 3683685925687816365
+    second: banknotes-fx_13
+  - first:
+      213: 8314392267657877961
+    second: banknotes-fx_14
+  - first:
+      213: -8588113849211372521
+    second: banknotes-fx_15
+  - first:
+      213: 7850241884154455586
+    second: banknotes-fx_16
+  - first:
+      213: 5885479149593651028
+    second: banknotes-fx_17
+  - first:
+      213: -8835905377126346811
+    second: banknotes-fx_18
+  - first:
+      213: -6866138068415121483
+    second: banknotes-fx_19
+  - first:
+      213: -3514672215217932493
+    second: banknotes-fx_20
+  - first:
+      213: -2864960998561248905
+    second: banknotes-fx_21
+  - first:
+      213: 2237827096351575996
+    second: banknotes-fx_22
+  - first:
+      213: -6195895002019510947
+    second: banknotes-fx_23
+  - first:
+      213: -1894107850939981788
+    second: banknotes-fx_24
+  - first:
+      213: 2901466821270265521
+    second: banknotes-fx_25
+  - first:
+      213: -8124678006951179943
+    second: banknotes-fx_26
+  - first:
+      213: -1830198536450943888
+    second: banknotes-fx_27
+  - first:
+      213: -6923398249326176362
+    second: banknotes-fx_28
+  - first:
+      213: 5164464713059304402
+    second: banknotes-fx_29
+  - first:
+      213: -2077395723688395095
+    second: banknotes-fx_30
+  - first:
+      213: -3302269549166943569
+    second: banknotes-fx_31
+  - first:
+      213: 5947354357130250878
+    second: banknotes-fx_32
+  - first:
+      213: 2076058428664493910
+    second: banknotes-fx_33
+  - first:
+      213: 1981256313941375768
+    second: banknotes-fx_34
+  - first:
+      213: -8669790715025233434
+    second: banknotes-fx_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: banknotes-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ecfad41e62233933ea89a5b661aea41
+      internalID: 1332643974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banknotes-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67c119ad83980a25a3fbd6fe63a08446
+      internalID: -1251409006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banknotes-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 595920bb079a68cb930ce73f9630c76e
+      internalID: -385328595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banknotes-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3eb9d286e6ef584408181db6778b127
+      internalID: 1899486424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banknotes-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9c2c69ab3a272708ed89738d987086c
+      internalID: -1673599072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banknotes-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41ea11e8ea0735b50946dc041b25fadc
+      internalID: 751229755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banknotes-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3921cc62a9662e8c1bd4ea99a09c39f3
+      internalID: -641013934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banknotes-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 973fa513af28da46685b0960ae4c2beb
+      internalID: 1061874875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banknotes-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a305b5b11d5f07d31191a8b2f073769
+      internalID: 573392812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banknotes-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35e147c4bf6dba298e4f5f294bbbfdae
+      internalID: -1529629168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a2f49991199b05242bc7831a31b1a966
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      banknotes-fx-01: 1332643974
+      banknotes-fx-02: -1251409006
+      banknotes-fx-03: -385328595
+      banknotes-fx-04: 1899486424
+      banknotes-fx-05: -1673599072
+      banknotes-fx-06: 751229755
+      banknotes-fx-07: -641013934
+      banknotes-fx-08: 1061874875
+      banknotes-fx-09: 573392812
+      banknotes-fx-10: -1529629168
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/banknotes-fx.png
+  uploadId: 1070856

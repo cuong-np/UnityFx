@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 553087c5f2b4cb142acce4187ffc84b2
+labels:
+- Cartoon
+- Projectile
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8008013002948257306
+    second: bloom-dragon-fx_0
+  - first:
+      213: 2065437796615227368
+    second: bloom-dragon-fx_1
+  - first:
+      213: -8239548595485262571
+    second: bloom-dragon-fx_2
+  - first:
+      213: -4581174784672491471
+    second: bloom-dragon-fx_3
+  - first:
+      213: 972506874113061491
+    second: bloom-dragon-fx_4
+  - first:
+      213: -656039420807042022
+    second: bloom-dragon-fx_5
+  - first:
+      213: -5387427588022624253
+    second: bloom-dragon-fx_6
+  - first:
+      213: -8134849133128439726
+    second: bloom-dragon-fx_7
+  - first:
+      213: 1949611202466303810
+    second: bloom-dragon-fx_8
+  - first:
+      213: -9047383409909840688
+    second: bloom-dragon-fx_9
+  - first:
+      213: -280915521057017523
+    second: bloom-dragon-fx_10
+  - first:
+      213: -3910566918666895020
+    second: bloom-dragon-fx_11
+  - first:
+      213: 1461436637058616941
+    second: bloom-dragon-fx_12
+  - first:
+      213: -7327085531083342780
+    second: bloom-dragon-fx_13
+  - first:
+      213: -1828341369172140273
+    second: bloom-dragon-fx_14
+  - first:
+      213: 4525319155882732120
+    second: bloom-dragon-fx_15
+  - first:
+      213: -5561862303561964910
+    second: bloom-dragon-fx_16
+  - first:
+      213: -5366030045072867044
+    second: bloom-dragon-fx_17
+  - first:
+      213: 6392096563171315088
+    second: bloom-dragon-fx_18
+  - first:
+      213: 2638690636061662053
+    second: bloom-dragon-fx_19
+  - first:
+      213: -2792880851781064001
+    second: bloom-dragon-fx_20
+  - first:
+      213: -2706335826025870935
+    second: bloom-dragon-fx_21
+  - first:
+      213: -1797018469625122293
+    second: bloom-dragon-fx_22
+  - first:
+      213: 2074213957028242885
+    second: bloom-dragon-fx_23
+  - first:
+      213: 5315887743047492945
+    second: bloom-dragon-fx_24
+  - first:
+      213: -3437313545530315974
+    second: bloom-dragon-fx_25
+  - first:
+      213: 8758573396743138915
+    second: bloom-dragon-fx_26
+  - first:
+      213: 1242880788479979085
+    second: bloom-dragon-fx_27
+  - first:
+      213: 4878830129760046598
+    second: bloom-dragon-fx_28
+  - first:
+      213: -5646211220715569169
+    second: bloom-dragon-fx_29
+  - first:
+      213: 3573525906505355018
+    second: bloom-dragon-fx_30
+  - first:
+      213: 3908207119439475061
+    second: bloom-dragon-fx_31
+  - first:
+      213: -5438246314567036066
+    second: bloom-dragon-fx_32
+  - first:
+      213: 2840936795947460710
+    second: bloom-dragon-fx_33
+  - first:
+      213: -5201982367733186368
+    second: bloom-dragon-fx_34
+  - first:
+      213: 3401320925875964239
+    second: bloom-dragon-fx_35
+  - first:
+      213: -7094873350836849629
+    second: bloom-dragon-fx_36
+  - first:
+      213: 5276688421423863453
+    second: bloom-dragon-fx_37
+  - first:
+      213: -5091595383775070406
+    second: bloom-dragon-fx_38
+  - first:
+      213: 850618966023973834
+    second: bloom-dragon-fx_39
+  - first:
+      213: 4587480332009532095
+    second: bloom-dragon-fx_40
+  - first:
+      213: 4477264488271307379
+    second: bloom-dragon-fx_41
+  - first:
+      213: -8186334313706344841
+    second: bloom-dragon-fx_42
+  - first:
+      213: 6547005043769043214
+    second: bloom-dragon-fx_43
+  - first:
+      213: 4023501251765330228
+    second: bloom-dragon-fx_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bloom-dragon-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79d74b8f9009673475e260d27d46ae91
+      internalID: -755329954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloom-dragon-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16421694699fa512fba870c6055a3136
+      internalID: -842866224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloom-dragon-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7db0b4d006634664a31bb30ebc9c1b0c
+      internalID: 1833100794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloom-dragon-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de725f6c72d1ab235215c121c2111d27
+      internalID: -1669612293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloom-dragon-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6aa376e2ad802a7f352e3817b0074e65
+      internalID: -1289376640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloom-dragon-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cde2124e34a3994fd016ebd468a51bf5
+      internalID: -1654762032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloom-dragon-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dd2f9766eb15fe89bd48e3f36c2a2ca
+      internalID: 492488642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloom-dragon-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 907912311669f338a85769be33409fc8
+      internalID: 256282501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloom-dragon-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d6b53d552b47c2fd6f522f6abeb0a3b
+      internalID: -1323458434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloom-dragon-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8823b629d0f674482a6195fb0879a854
+      internalID: 2144194727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ed3904ca753365343925756ef51f966e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bloom-dragon-fx-01: -755329954
+      bloom-dragon-fx-02: -842866224
+      bloom-dragon-fx-03: 1833100794
+      bloom-dragon-fx-04: -1669612293
+      bloom-dragon-fx-05: -1289376640
+      bloom-dragon-fx-06: -1654762032
+      bloom-dragon-fx-07: 492488642
+      bloom-dragon-fx-08: 256282501
+      bloom-dragon-fx-09: -1323458434
+      bloom-dragon-fx-10: 2144194727
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/bloom-dragon-fx.png
+  uploadId: 1070856

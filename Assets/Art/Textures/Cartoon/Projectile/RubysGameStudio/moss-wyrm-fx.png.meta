@@ -1,0 +1,561 @@
+fileFormatVersion: 2
+guid: 6999780b32042334b88aba59fc50b738
+labels:
+- Cartoon
+- Projectile
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -937841766852560754
+    second: moss-wyrm-fx_0
+  - first:
+      213: 8507315400948549940
+    second: moss-wyrm-fx_1
+  - first:
+      213: -8063457219129828434
+    second: moss-wyrm-fx_2
+  - first:
+      213: 8120544880182573156
+    second: moss-wyrm-fx_3
+  - first:
+      213: 2734876130316796500
+    second: moss-wyrm-fx_4
+  - first:
+      213: 33492606990513498
+    second: moss-wyrm-fx_5
+  - first:
+      213: -1660619267682520296
+    second: moss-wyrm-fx_6
+  - first:
+      213: -6018968204495758180
+    second: moss-wyrm-fx_7
+  - first:
+      213: 6016206933116612422
+    second: moss-wyrm-fx_8
+  - first:
+      213: 5177886448551816497
+    second: moss-wyrm-fx_9
+  - first:
+      213: 8859426413183793817
+    second: moss-wyrm-fx_10
+  - first:
+      213: -3016357936380064711
+    second: moss-wyrm-fx_11
+  - first:
+      213: 1875854612111524130
+    second: moss-wyrm-fx_12
+  - first:
+      213: 2529917586712569224
+    second: moss-wyrm-fx_13
+  - first:
+      213: -1663178272214306720
+    second: moss-wyrm-fx_14
+  - first:
+      213: 3154102112800353320
+    second: moss-wyrm-fx_15
+  - first:
+      213: -3590193049399971187
+    second: moss-wyrm-fx_16
+  - first:
+      213: -5348764215222974506
+    second: moss-wyrm-fx_17
+  - first:
+      213: -4707503040598658985
+    second: moss-wyrm-fx_18
+  - first:
+      213: 1450871988389187431
+    second: moss-wyrm-fx_19
+  - first:
+      213: -7631685471083507183
+    second: moss-wyrm-fx_20
+  - first:
+      213: 8043428729407113366
+    second: moss-wyrm-fx_21
+  - first:
+      213: 3290459032680599901
+    second: moss-wyrm-fx_22
+  - first:
+      213: 2063364437874090227
+    second: moss-wyrm-fx_23
+  - first:
+      213: -6512926488655038901
+    second: moss-wyrm-fx_24
+  - first:
+      213: -8374948475909243913
+    second: moss-wyrm-fx_25
+  - first:
+      213: 6297629492833669561
+    second: moss-wyrm-fx_26
+  - first:
+      213: 4110288724906031066
+    second: moss-wyrm-fx_27
+  - first:
+      213: -394294122324483830
+    second: moss-wyrm-fx_28
+  - first:
+      213: 7394962054878751591
+    second: moss-wyrm-fx_29
+  - first:
+      213: 1250334541889900857
+    second: moss-wyrm-fx_30
+  - first:
+      213: -6872718636097919631
+    second: moss-wyrm-fx_31
+  - first:
+      213: -7280632276651469228
+    second: moss-wyrm-fx_32
+  - first:
+      213: -363367110482888194
+    second: moss-wyrm-fx_33
+  - first:
+      213: 6172366903072483691
+    second: moss-wyrm-fx_34
+  - first:
+      213: -263489353823893483
+    second: moss-wyrm-fx_35
+  - first:
+      213: -2817054986903232869
+    second: moss-wyrm-fx_36
+  - first:
+      213: -71625599091540560
+    second: moss-wyrm-fx_37
+  - first:
+      213: -2299684223545432204
+    second: moss-wyrm-fx_38
+  - first:
+      213: 5155880907588486172
+    second: moss-wyrm-fx_39
+  - first:
+      213: 9217993446123800847
+    second: moss-wyrm-fx_40
+  - first:
+      213: 1958609321509370039
+    second: moss-wyrm-fx_41
+  - first:
+      213: -6471759447473835806
+    second: moss-wyrm-fx_42
+  - first:
+      213: 7596761435596670747
+    second: moss-wyrm-fx_43
+  - first:
+      213: -1401089780338415172
+    second: moss-wyrm-fx_44
+  - first:
+      213: 4126406227397393285
+    second: moss-wyrm-fx_45
+  - first:
+      213: -918885424661974868
+    second: moss-wyrm-fx_46
+  - first:
+      213: -5868733721141739876
+    second: moss-wyrm-fx_47
+  - first:
+      213: -5519286545702823599
+    second: moss-wyrm-fx_48
+  - first:
+      213: -7947153658147908199
+    second: moss-wyrm-fx_49
+  - first:
+      213: 3925120401637390692
+    second: moss-wyrm-fx_50
+  - first:
+      213: -5300744350515264581
+    second: moss-wyrm-fx_51
+  - first:
+      213: 3899442801619486545
+    second: moss-wyrm-fx_52
+  - first:
+      213: 4619637268081141019
+    second: moss-wyrm-fx_53
+  - first:
+      213: -1404089228762936900
+    second: moss-wyrm-fx_54
+  - first:
+      213: 220888641396520741
+    second: moss-wyrm-fx_55
+  - first:
+      213: -8437800210259470972
+    second: moss-wyrm-fx_56
+  - first:
+      213: 7046466936962384020
+    second: moss-wyrm-fx_57
+  - first:
+      213: 1704246946054083319
+    second: moss-wyrm-fx_58
+  - first:
+      213: 6484194634681237857
+    second: moss-wyrm-fx_59
+  - first:
+      213: 6260156681665325163
+    second: moss-wyrm-fx_60
+  - first:
+      213: 4106987423891167803
+    second: moss-wyrm-fx_61
+  - first:
+      213: -6575829421684472084
+    second: moss-wyrm-fx_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: moss-wyrm-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f62deb5a001704701c6da0bdc1c9ecbd
+      internalID: -836495662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moss-wyrm-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cca68f4b8d7669d834c20578d174591
+      internalID: -43828309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moss-wyrm-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 075299b7d9a7961fa67cf33a69df31c3
+      internalID: 887680849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moss-wyrm-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4919597a7a1627365c84cca6cf27d59
+      internalID: -1162207363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moss-wyrm-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6ee438bf6b4f37cedd98908a8dd9a30
+      internalID: -420127412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moss-wyrm-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0f2ad9ccb1008b1d14dc11abe3c7303
+      internalID: 1527399401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moss-wyrm-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03bcaa5006c6a7b468e5aae49d4e77c0
+      internalID: 1827148935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moss-wyrm-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f46aad13e5d00a80f9162bf48f081f7
+      internalID: -1822207573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moss-wyrm-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bcb3927f77b7b87b2750e541d76c6cf
+      internalID: 781610454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moss-wyrm-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20d53e994bd5bd0467ad1814d1c8673e
+      internalID: -1254779843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a5cca391365db5e40a0df785ff7716d7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      moss-wyrm-fx-01: -836495662
+      moss-wyrm-fx-02: -43828309
+      moss-wyrm-fx-03: 887680849
+      moss-wyrm-fx-04: -1162207363
+      moss-wyrm-fx-05: -420127412
+      moss-wyrm-fx-06: 1527399401
+      moss-wyrm-fx-07: 1827148935
+      moss-wyrm-fx-08: -1822207573
+      moss-wyrm-fx-09: 781610454
+      moss-wyrm-fx-10: -1254779843
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/moss-wyrm-fx.png
+  uploadId: 1070856

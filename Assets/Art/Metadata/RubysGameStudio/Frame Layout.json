@@ -1,0 +1,247 @@
+{
+  "cell": 192,
+  "fps": 24,
+  "frames": 10,
+  "effects": [
+    {
+      "id": "skeleton",
+      "displayName": "Ivory Bone",
+      "group": "pack01",
+      "sheet": "skeleton-fx"
+    },
+    {
+      "id": "dragon",
+      "displayName": "Emerald Fireball",
+      "group": "pack01",
+      "sheet": "dragon-fx"
+    },
+    {
+      "id": "ghost",
+      "displayName": "Soul Wisp",
+      "group": "pack01",
+      "sheet": "ghost-fx"
+    },
+    {
+      "id": "dog",
+      "displayName": "Fetch Bone",
+      "group": "pack01",
+      "sheet": "dog-fx"
+    },
+    {
+      "id": "cat",
+      "displayName": "Yarn Bolt",
+      "group": "pack01",
+      "sheet": "cat-fx"
+    },
+    {
+      "id": "zombie",
+      "displayName": "Toxic Glob",
+      "group": "pack01",
+      "sheet": "zombie-fx"
+    },
+    {
+      "id": "elephant",
+      "displayName": "Water Splash",
+      "group": "pack01",
+      "sheet": "elephant-fx"
+    },
+    {
+      "id": "chicken",
+      "displayName": "Egg Shot",
+      "group": "pack01",
+      "sheet": "chicken-fx"
+    },
+    {
+      "id": "slime",
+      "displayName": "Slime Shot",
+      "group": "pack01",
+      "sheet": "slime-fx"
+    },
+    {
+      "id": "turtle",
+      "displayName": "Shell Disc",
+      "group": "pack01",
+      "sheet": "turtle-fx"
+    },
+    {
+      "id": "ruby-hoardling",
+      "displayName": "Ruby Bolt",
+      "group": "dragons",
+      "sheet": "ruby-hoardling-fx"
+    },
+    {
+      "id": "ember-drake",
+      "displayName": "Ember Coal",
+      "group": "dragons",
+      "sheet": "ember-drake-fx"
+    },
+    {
+      "id": "frost-wyvern",
+      "displayName": "Frost Lance",
+      "group": "dragons",
+      "sheet": "frost-wyvern-fx"
+    },
+    {
+      "id": "moss-wyrm",
+      "displayName": "Moss Seed",
+      "group": "dragons",
+      "sheet": "moss-wyrm-fx"
+    },
+    {
+      "id": "tide-dragon",
+      "displayName": "Tidal Pearl",
+      "group": "dragons",
+      "sheet": "tide-dragon-fx"
+    },
+    {
+      "id": "storm-quetzal",
+      "displayName": "Thunder Feather",
+      "group": "dragons",
+      "sheet": "storm-quetzal-fx"
+    },
+    {
+      "id": "obsidian-drake",
+      "displayName": "Obsidian Shard",
+      "group": "dragons",
+      "sheet": "obsidian-drake-fx"
+    },
+    {
+      "id": "bloom-dragon",
+      "displayName": "Petal Bolt",
+      "group": "dragons",
+      "sheet": "bloom-dragon-fx"
+    },
+    {
+      "id": "mooncloud-long",
+      "displayName": "Moon Pearl",
+      "group": "dragons",
+      "sheet": "mooncloud-long-fx"
+    },
+    {
+      "id": "clockwork-dragon",
+      "displayName": "Brass Spark",
+      "group": "dragons",
+      "sheet": "clockwork-dragon-fx"
+    },
+    {
+      "id": "coin",
+      "displayName": "Gold Pickup",
+      "group": "pickups",
+      "sheet": "coin-fx"
+    },
+    {
+      "id": "xp",
+      "displayName": "XP Pickup",
+      "group": "pickups",
+      "sheet": "xp-fx"
+    },
+    {
+      "id": "heal",
+      "displayName": "Healing Pickup",
+      "group": "pickups",
+      "sheet": "heal-fx"
+    },
+    {
+      "id": "shield",
+      "displayName": "Shield Pickup",
+      "group": "pickups",
+      "sheet": "shield-fx"
+    },
+    {
+      "id": "power",
+      "displayName": "Power Pickup",
+      "group": "pickups",
+      "sheet": "power-fx"
+    },
+    {
+      "id": "banknotes",
+      "displayName": "Banknotes Pickup",
+      "group": "pickups",
+      "sheet": "banknotes-fx"
+    },
+    {
+      "id": "treasure-chest",
+      "displayName": "Treasure Chest Pickup",
+      "group": "pickups",
+      "sheet": "treasure-chest-fx"
+    },
+    {
+      "id": "fish",
+      "displayName": "Fish Pickup",
+      "group": "pickups",
+      "sheet": "fish-fx"
+    },
+    {
+      "id": "fishing-rod",
+      "displayName": "Fishing Rod Pickup",
+      "group": "pickups",
+      "sheet": "fishing-rod-fx"
+    },
+    {
+      "id": "key",
+      "displayName": "Key Pickup",
+      "group": "pickups",
+      "sheet": "key-fx"
+    },
+    {
+      "id": "comic-hit",
+      "displayName": "Comic Hit",
+      "group": "cartoon",
+      "sheet": "comic-hit-fx"
+    },
+    {
+      "id": "dust-puff",
+      "displayName": "Dust Puff",
+      "group": "cartoon",
+      "sheet": "dust-puff-fx"
+    },
+    {
+      "id": "spawn-poof",
+      "displayName": "Spawn Poof",
+      "group": "cartoon",
+      "sheet": "spawn-poof-fx"
+    },
+    {
+      "id": "speed-dash",
+      "displayName": "Speed Dash",
+      "group": "cartoon",
+      "sheet": "speed-dash-fx"
+    },
+    {
+      "id": "dizzy-stars",
+      "displayName": "Dizzy Stars",
+      "group": "cartoon",
+      "sheet": "dizzy-stars-fx"
+    },
+    {
+      "id": "sweat-drop",
+      "displayName": "Sweat Drop",
+      "group": "cartoon",
+      "sheet": "sweat-drop-fx"
+    },
+    {
+      "id": "angry-steam",
+      "displayName": "Angry Steam",
+      "group": "cartoon",
+      "sheet": "angry-steam-fx"
+    },
+    {
+      "id": "surprise-burst",
+      "displayName": "Surprise Burst",
+      "group": "cartoon",
+      "sheet": "surprise-burst-fx"
+    },
+    {
+      "id": "musical-notes",
+      "displayName": "Musical Notes",
+      "group": "cartoon",
+      "sheet": "musical-notes-fx"
+    },
+    {
+      "id": "heart-pop",
+      "displayName": "Heart Pop",
+      "group": "cartoon",
+      "sheet": "heart-pop-fx"
+    }
+  ]
+}

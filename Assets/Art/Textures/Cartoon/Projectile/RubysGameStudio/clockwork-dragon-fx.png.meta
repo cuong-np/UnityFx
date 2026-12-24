@@ -1,0 +1,513 @@
+fileFormatVersion: 2
+guid: 831651f1f8c00bf4cb59de4ce207f6f0
+labels:
+- Cartoon
+- Projectile
+- RubysGameStudio
+- Flipbook
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3269547426319827674
+    second: clockwork-dragon-fx_0
+  - first:
+      213: 1316802267474533281
+    second: clockwork-dragon-fx_1
+  - first:
+      213: 4120657691505641876
+    second: clockwork-dragon-fx_2
+  - first:
+      213: -2243770067407608347
+    second: clockwork-dragon-fx_3
+  - first:
+      213: -3067878155593952339
+    second: clockwork-dragon-fx_4
+  - first:
+      213: 7131047201562900003
+    second: clockwork-dragon-fx_5
+  - first:
+      213: -4437205488402304136
+    second: clockwork-dragon-fx_6
+  - first:
+      213: -6864065041956261418
+    second: clockwork-dragon-fx_7
+  - first:
+      213: 9194529385956197537
+    second: clockwork-dragon-fx_8
+  - first:
+      213: 450865140211565223
+    second: clockwork-dragon-fx_9
+  - first:
+      213: 1701015429961419949
+    second: clockwork-dragon-fx_10
+  - first:
+      213: -9137800896788565248
+    second: clockwork-dragon-fx_11
+  - first:
+      213: 5660117419491924326
+    second: clockwork-dragon-fx_12
+  - first:
+      213: -8960151237753902630
+    second: clockwork-dragon-fx_13
+  - first:
+      213: 4900278163884129200
+    second: clockwork-dragon-fx_14
+  - first:
+      213: -4122284301704711656
+    second: clockwork-dragon-fx_15
+  - first:
+      213: 6776008474761921482
+    second: clockwork-dragon-fx_16
+  - first:
+      213: 1635866959709171492
+    second: clockwork-dragon-fx_17
+  - first:
+      213: 3999550541599651200
+    second: clockwork-dragon-fx_18
+  - first:
+      213: -2149668772915248956
+    second: clockwork-dragon-fx_19
+  - first:
+      213: 8569264880752732119
+    second: clockwork-dragon-fx_20
+  - first:
+      213: 7925914085674107044
+    second: clockwork-dragon-fx_21
+  - first:
+      213: 2894290891857937955
+    second: clockwork-dragon-fx_22
+  - first:
+      213: 15374618224054237
+    second: clockwork-dragon-fx_23
+  - first:
+      213: -3855705304905707848
+    second: clockwork-dragon-fx_24
+  - first:
+      213: 7236981430293497003
+    second: clockwork-dragon-fx_25
+  - first:
+      213: 8066159814644790601
+    second: clockwork-dragon-fx_26
+  - first:
+      213: 4002443378947357415
+    second: clockwork-dragon-fx_27
+  - first:
+      213: 2431049591003696623
+    second: clockwork-dragon-fx_28
+  - first:
+      213: -5376717853722100008
+    second: clockwork-dragon-fx_29
+  - first:
+      213: 1173881364382182793
+    second: clockwork-dragon-fx_30
+  - first:
+      213: 4164718140584021407
+    second: clockwork-dragon-fx_31
+  - first:
+      213: -5148216267454821449
+    second: clockwork-dragon-fx_32
+  - first:
+      213: 8759557864045704482
+    second: clockwork-dragon-fx_33
+  - first:
+      213: -5022865200389356912
+    second: clockwork-dragon-fx_34
+  - first:
+      213: 6779857940082133967
+    second: clockwork-dragon-fx_35
+  - first:
+      213: 3483457661959654469
+    second: clockwork-dragon-fx_36
+  - first:
+      213: -8348409940751238261
+    second: clockwork-dragon-fx_37
+  - first:
+      213: -4953581439234978809
+    second: clockwork-dragon-fx_38
+  - first:
+      213: -1309809727651394573
+    second: clockwork-dragon-fx_39
+  - first:
+      213: -8426792188565956901
+    second: clockwork-dragon-fx_40
+  - first:
+      213: 6109542945943938165
+    second: clockwork-dragon-fx_41
+  - first:
+      213: 5908535348876465047
+    second: clockwork-dragon-fx_42
+  - first:
+      213: 5738935284573440041
+    second: clockwork-dragon-fx_43
+  - first:
+      213: -5097022757391003657
+    second: clockwork-dragon-fx_44
+  - first:
+      213: 8594789359849439646
+    second: clockwork-dragon-fx_45
+  - first:
+      213: -5564964022431532586
+    second: clockwork-dragon-fx_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: clockwork-dragon-fx-01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6fcd6d04b873fa2b1361c77cc2f1ded
+      internalID: 717856504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clockwork-dragon-fx-02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f51b13c2605cde354090e080e2d4530
+      internalID: 489406502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clockwork-dragon-fx-03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 257d49c28b708ad1e852a95c43f69163
+      internalID: -1188808544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clockwork-dragon-fx-04
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ea6b8c5604ff54a0986a2a63629b3fa
+      internalID: -835436197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clockwork-dragon-fx-05
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4999b53e15fc0286a9ad2f6d21f0705e
+      internalID: -1109280547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clockwork-dragon-fx-06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8e020f706ef6e80b2ac691c8e0a46c0
+      internalID: -223620107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clockwork-dragon-fx-07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80f77fc4024f064df56fbece55113866
+      internalID: 2078570078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clockwork-dragon-fx-08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe3ef318c55aab4454601683791c9346
+      internalID: 1665274153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clockwork-dragon-fx-09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b416324a58ab97bf18f56f3c208eaaa
+      internalID: 1794141712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clockwork-dragon-fx-10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46e5cacd2ebb1a0799e936e0f6f99cb2
+      internalID: 1290099796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: af4b40bb8c491d547b4ebcac9f4e1db6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      clockwork-dragon-fx-01: 717856504
+      clockwork-dragon-fx-02: 489406502
+      clockwork-dragon-fx-03: -1188808544
+      clockwork-dragon-fx-04: -835436197
+      clockwork-dragon-fx-05: -1109280547
+      clockwork-dragon-fx-06: -223620107
+      clockwork-dragon-fx-07: 2078570078
+      clockwork-dragon-fx-08: 1665274153
+      clockwork-dragon-fx-09: 1794141712
+      clockwork-dragon-fx-10: 1290099796
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 439032
+  packageName: "2D Cartoon Impact & Pickup FX \u2014 Free"
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Cartoon Impact FX/Art/Sheets/clockwork-dragon-fx.png
+  uploadId: 1070856
