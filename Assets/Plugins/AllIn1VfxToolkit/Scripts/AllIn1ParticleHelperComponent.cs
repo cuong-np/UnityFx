@@ -518,9 +518,9 @@ namespace AllIn1VfxToolkit
             psHelperPresetAsset.colorLifetime = colorLifetime;
             psHelperPresetAsset.sizeLifetime = sizeLifetime;
 
-            string path = "Assets/AllIn1VfxToolkit/ParticlePresets/Resources";
+            string path = "Assets/Plugins/AllIn1VfxToolkit/ParticlePresets/Resources";
             if(PlayerPrefs.HasKey("All1VfxParticlePresets")) path = PlayerPrefs.GetString("All1VfxParticlePresets") + "/";
-            else PlayerPrefs.SetString("All1VfxParticlePresets", "Assets/AllIn1VfxToolkit/ParticlePresets/Resources");
+            else PlayerPrefs.SetString("All1VfxParticlePresets", "Assets/Plugins/AllIn1VfxToolkit/ParticlePresets/Resources");
             if(!System.IO.Directory.Exists(path))
             {
                 EditorUtility.DisplayDialog("The desired Particle Presets Save Path doesn't exist",
@@ -568,9 +568,9 @@ namespace AllIn1VfxToolkit
 
             Preset psPreset = new Preset(ps);
             
-            string path = "Assets/AllIn1VfxToolkit/ParticlePresets/Resources";
+            string path = "Assets/Plugins/AllIn1VfxToolkit/ParticlePresets/Resources";
             if(PlayerPrefs.HasKey("All1VfxParticlePresets")) path = PlayerPrefs.GetString("All1VfxParticlePresets") + "/";
-            else PlayerPrefs.SetString("All1VfxParticlePresets", "Assets/AllIn1VfxToolkit/ParticlePresets/Resources");
+            else PlayerPrefs.SetString("All1VfxParticlePresets", "Assets/Plugins/AllIn1VfxToolkit/ParticlePresets/Resources");
             if(!System.IO.Directory.Exists(path))
             {
                 EditorUtility.DisplayDialog("The desired Particle Presets Save Path doesn't exist",

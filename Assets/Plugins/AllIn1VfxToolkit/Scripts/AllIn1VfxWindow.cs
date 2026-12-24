@@ -18,14 +18,14 @@ namespace AllIn1VfxToolkit
             GetWindow<AllIn1VfxWindow>("All In 1 VFX Toolkit Window");
         }
 
-        public static readonly string materialsSavesPath = "Assets/AllIn1VfxToolkit/MaterialSaves";
-        public static readonly string particlePresetsSavesPath = "Assets/AllIn1VfxToolkit/ParticlePresets/Resources";
-        public static readonly string renderImagesSavesPath = "Assets/AllIn1VfxToolkit/Demo & Assets/Textures";
-        public static readonly string normalMapSavesPath = "Assets/AllIn1VfxToolkit/Demo & Assets/Textures/Distortion Normal Maps";
-        public static readonly string gradientSavesPath = "Assets/AllIn1VfxToolkit/Demo & Assets/Textures/Color Gradients";
-        public static readonly string noiseSavesPath = "Assets/AllIn1VfxToolkit/Demo & Assets/Textures/Noise";
-        public static readonly string atlasSavesPath = "Assets/AllIn1VfxToolkit/Demo & Assets/Textures/Shapes";
-        public static readonly string materialAutoSetupSavesPath = "Assets/AllIn1VfxToolkit/Demo & Assets/Demo/Materials";
+        public static readonly string materialsSavesPath = "Assets/Plugins/AllIn1VfxToolkit/MaterialSaves";
+        public static readonly string particlePresetsSavesPath = "Assets/Plugins/AllIn1VfxToolkit/ParticlePresets/Resources";
+        public static readonly string renderImagesSavesPath = "Assets/Plugins/AllIn1VfxToolkit/Demo & Assets/Textures";
+        public static readonly string normalMapSavesPath = "Assets/Plugins/AllIn1VfxToolkit/Demo & Assets/Textures/Distortion Normal Maps";
+        public static readonly string gradientSavesPath = "Assets/Plugins/AllIn1VfxToolkit/Demo & Assets/Textures/Color Gradients";
+        public static readonly string noiseSavesPath = "Assets/Plugins/AllIn1VfxToolkit/Demo & Assets/Textures/Noise";
+        public static readonly string atlasSavesPath = "Assets/Plugins/AllIn1VfxToolkit/Demo & Assets/Textures/Shapes";
+        public static readonly string materialAutoSetupSavesPath = "Assets/Plugins/AllIn1VfxToolkit/Demo & Assets/Demo/Materials";
 
         private const string Version = "1.3";
         public Vector2 scrollPosition = Vector2.zero;
